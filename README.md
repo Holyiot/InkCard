@@ -1,4 +1,4 @@
-for inkcard user manual  please visit this link  https://springmao.github.io/InkCard/
+for inkcard user manual  please visit this link  https://holyiot.github.io/InkCard/
 this files included the english inkcard user manual and  chinese(中文操作手册) user manual 
 also has the APP download information for IOS and android in apple store and google play , also apk 
 and some discription about the info what use 
